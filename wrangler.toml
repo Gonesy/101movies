@@ -1,18 +1,11 @@
 name = "101movies"
-compatibility_date = "2024-09-23"
-# Required by Cloudflare Pages CI (wrangler 3.x) for node:stream; do not remove even if local wrangler 4.x builds without it.
-compatibility_flags = ["nodejs_compat"]
-pages_build_output_dir = "dist"
 
-[vars]
-VITE_BACKUP_API_ORIGIN = "https://101movies-backup.pages.dev"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+pages_build_output_dir = "dist"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "101movies-sync"
-database_id = "c3be0692-8e08-45b0-8d83-693e2597c5cd"
-
-[[d1_databases]]
-binding = "CATALOG_DB"
-database_name = "101movies-catalog"
-database_id = "035737fb-d33d-47a1-92a3-40d5229dd971"
+database_id = "9110b002-a8a4-4b9e-9642-d3bb9fd2ce77"
